@@ -47,7 +47,3 @@ If you wish to load the source code locally for development or customization:
 - `popup.js`: Script containing the download routing logic.
 - `background.js`: Service worker placeholder.
 - `logo.png`: Extension icon asset.
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
